@@ -1,0 +1,10 @@
+{
+  "name": "crew-planner",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "plan": "node src/cli.js",
+    "test": "node --test"
+  }
+}
